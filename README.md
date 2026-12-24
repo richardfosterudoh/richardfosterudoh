@@ -1,7 +1,7 @@
 <!--
   HOW TO USE: On GitHub, create a PUBLIC repository named EXACTLY your username
   (e.g. username/username), tick "Add a README file", then replace its README.md
-  with this file's contents. Replace YOUR-USERNAME below with your real username.
+  with this file's contents. Replace richardfosterudoh below with your real username.
 -->
 
 # 👋 Hi, I'm Richard Foster Udoh
@@ -20,9 +20,9 @@ I also do **AI training and response evaluation** (rubric-based rating and writt
 
 ## 🔨 Featured projects
 
-- 🍽️ **[Hospitality Ops Dashboard](https://github.com/YOUR-USERNAME/hospitality-ops-dashboard)** — inventory par levels, low/critical-stock alerts, reorder quantities and a weekly staff schedule. HTML/CSS/JavaScript, no dependencies.
-- 🧾 **[POS Sales Report Tool](https://github.com/YOUR-USERNAME/pos-sales-report)** — Python tool that turns a POS sales CSV into an end-of-day report with a cash-up variance check. Standard library only, with unit tests.
-- 🎞️ **[AI Video Evaluation Rubric](https://github.com/YOUR-USERNAME/ai-video-evaluation-rubric)** — score AI-generated video for physical plausibility, timestamp the first visible error, compare two clips, and export a written justification.
+- 🍽️ **[Hospitality Ops Dashboard](https://github.com/richardfosterudoh/hospitality-ops-dashboard)** — inventory par levels, low/critical-stock alerts, reorder quantities and a weekly staff schedule. HTML/CSS/JavaScript, no dependencies.
+- 🧾 **[POS Sales Report Tool](https://github.com/richardfosterudoh/pos-sales-report)** — Python tool that turns a POS sales CSV into an end-of-day report with a cash-up variance check. Standard library only, with unit tests.
+- 🎞️ **[AI Video Evaluation Rubric](https://github.com/richardfosterudoh/ai-video-evaluation-rubric)** — score AI-generated video for physical plausibility, timestamp the first visible error, compare two clips, and export a written justification.
 
 > Small, honest portfolio projects built from real work experience. Sample data only.
 
